@@ -378,7 +378,7 @@ I_3 &= \sum_{d\le x/\sqrt{n}}g(d)\left(H(x/d)-H(\sqrt{n})\right).
 \end{aligned}
 $$
 
-对于第一部分 $I_1$，枚举 $[1,\sqrt{n}]$ 中的 Powerful Number 作为 $k$，再枚举相应的 $d$，将贡献 $h(k)g(d)$ 统计到 $kd$ 对应桶中．随后，求桶中贡献的前缀和，就得到第一部分的贡献．对于第二部分和第三部分，分别枚举 $k$ 和 $d$，以及相应的桶，累计相应贡献即可．表达式中所需的 $H$ 值均在块筛 $\mathcal S_h$ 中，可以通过枚举 Powerful Number 快速预处理．
+对于第一部分 $I_1$，枚举 $[1,\sqrt{n}]$ 中的 Powerful Number 作为 $k$，再枚举相应的 $d$，将贡献 $h(k)g(d)$ 统计到 $kd$ 对应桶中．随后，求桶中贡献的前缀和，就得到第一部分的贡献．对于第二部分和第三部分，分别枚举 $k$ 和 $d$，以及相应的桶，累计相应贡献即可．表达式中所需的 $H$ 值均在块筛 $\mathcal S_h(n)$ 中，可以通过枚举 Powerful Number 快速预处理．
 
 不计 $\mathcal S_g(n)$ 的时空成本，算法的时间复杂度是 $O(\sqrt{n}\log n)$ 的，空间复杂度是 $O(\sqrt{n})$ 的．
 
